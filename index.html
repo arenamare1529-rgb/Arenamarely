@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Carmen</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #fffaf6;
+      color: #333;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #b5838d;
+    }
+    .button {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 20px;
+      font-size: 16px;
+      background-color: #ffcad4;
+      color: #333;
+      text-decoration: none;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .button:hover {
+      background-color: #f4acb7;
+    }
+    .text-box {
+      margin: 20px auto;
+      padding: 20px;
+      background-color: #ffe5ec;
+      border-radius: 10px;
+      max-width: 600px;
+      text-align: left;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Para Carmen 🌷</h1>
+
+  <a class="button" onclick="toggleTexto('verano22')">Mejor verano</a>
+  <div id="verano22" class="text-box" style="display: none;">
+    <strong>Verano del 22:</strong><br>
+    Recuerdo el día que conocí a Carmen. Un atardecer bonito, café frío y crema batida.  
+    Fue de las primeras veces que nos reímos juntas, parecíamos loquitas,  
+    todos nos miraban raro pero solo ella y yo sabíamos.
+  </div>
+
+  <a class="button" href="https://photos.app.goo.gl/SC1xuGph1oqkdWct8" target="_blank">Otoño del 22</a>
+  <a class="button" href="https://photos.app.goo.gl/bELySffVpLG7i3jL8" target="_blank">Primavera del 23</a>
+  <a class="button" href="https://photos.app.goo.gl/H6zRn57dc9fLDdGq8" target="_blank">Verano del 23</a>
+  <a class="button" href="https://photos.app.goo.gl/QKuAeftfMpg6dFFQA" target="_blank">Otoño del 23</a>
+  <a class="button" href="https://photos.app.goo.gl/DKs1tKgBrZMADPeE9" target="_blank">Invierno del 23-24</a>
+  <a class="button" href="https://photos.app.goo.gl/uA7ACqMuZv5qp4gt7" target="_blank">Primavera del 24</a>
+  <a class="button" href="https://photos.app.goo.gl/Y3kh7mZyjJjnYMjz8" target="_blank">Verano del 24</a>
+  <a class="button" href="https://photos.app.goo.gl/eyjF69QabSHWKJWE8" target="_blank">Otoño del 24</a>
+  <a class="button" href="https://photos.app.goo.gl/dkJnMfY9ehyvzffn8" target="_blank">Invierno del 24-25</a>
+  <a class="button" href="https://photos.app.goo.gl/w8E1nh6ckf5tnLc67" target="_blank">Primavera del 25</a>
+  <a class="button" href="https://photos.app.goo.gl/NKUTHr7drQ2hhmUbA" target="_blank">Verano del 25</a>
+
+  <a class="button" onclick="toggleTexto('estaciones')">Estaciones</a>
+  <div id="estaciones" class="text-box" style="display: none;">
+    Ya lo he dicho muchas veces, pero las estaciones son más agradables y bonitas porque estás aquí,  
+    mi días y mi vida cambiaron gracias a ti, gracias por llegar a mi vida,  
+    por quererme y por ser tú, mi Carmen.
+  </div>
+
+  <a class="button" onclick="toggleTexto('cumpleanos')">Cumpleaños</a>
+  <div id="cumpleanos" class="text-box" style="display: none;">
+    Carmen - 29 de enero  
+    Mariana - 15 de febrero
+  </div>
+
+  <a class="button" onclick="toggleTexto('paraCarmen')">Para Carmen</a>
+  <div id="paraCarmen" class="text-box" style="display: none;">
+    Con todo el cariño y amor del mundo, Marianita 💌  
+    Especialmente pensando en ti y para ti.
+  </div>
+
+  <a class="button" href="https://open.spotify.com/playlist/0l0iEAKA6TEMYTyOSHUfLm?si=-3oYWdj8RYegAsQ764qAPQ&pi=qerZiromSaKQg" target="_blank">Playlist</a>
+
+  <a class="button" href="https://www.instagram.com/vidade.are.na?igsh=MWJyYzJmMmR2NmhpcA%3D%3D&utm_source=qr" target="_blank">Contactos</a>
+
+  <a class="button" href="https://photos.app.goo.gl/YVYm55y2QSANYotf9" target="_blank">Fotos</a>
+
+  <script>
+    function toggleTexto(id) {
+      var x = document.getElementById(id);
+      if (x.style.display === "none") {
+        x.style.display = "block";
+      } else {
+        x.style.display = "none";
+      }
+    }
+  </script>
+
+</body>
+</html>
